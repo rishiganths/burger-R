@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Burger House | Best Burgers</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h2 class="logo">🍔 Burger<span>House</span></h2>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li><li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="cart-btn" onclick="showCart()">🛒 Cart (<span id="cart-count">0</span>)</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="tagline">FRESH • TASTY • DELICIOUS</p>
+        <h1>THE ULTIMATE<br><span>BURGER</span> EXPERIENCE</h1>
+        <p>Fresh ingredients, juicy patties and unforgettable taste.</p>
+        <a href="#menu" class="btn">ORDER NOW →</a>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700" alt="Delicious burger">
+      </div>
+    </section>
+
+    <section class="menu" id="menu">
+      <h2>Our Special Menu</h2>
+      <p class="subtitle">Choose your favourite burger</p>
+      <div class="menu-container">
+        <article class="burger-card">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Classic Burger">
+          <h3>Classic Burger</h3><p>Fresh lettuce, cheese and juicy patty.</p>
+          <h4>₹149</h4><button onclick="addToCart('Classic Burger',149)">Add to Cart</button>
+        </article>
+        <article class="burger-card">
+          <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433a?w=500" alt="Cheese Burger">
+          <h3>Cheese Burger</h3><p>Extra cheese with delicious sauce.</p>
+          <h4>₹179</h4><button onclick="addToCart('Cheese Burger',179)">Add to Cart</button>
+        </article>
+        <article class="burger-card">
+          <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=500" alt="Chicken Burger">
+          <h3>Chicken Burger</h3><p>Crispy chicken with special seasoning.</p>
+          <h4>₹199</h4><button onclick="addToCart('Chicken Burger',199)">Add to Cart</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2>Why Choose Burger House?</h2>
+      <p>We serve freshly prepared burgers made with quality ingredients. Every bite brings happiness!</p>
+    </section>
+    <section class="contact" id="contact">
+      <h2>Hungry? Let's Talk!</h2><p>Contact us for your favourite burgers.</p>
+      <a href="mailto:hello@burgerhouse.com" class="btn">Contact Us</a>
+    </section>
+  </main>
+  <footer><p>© 2026 Burger House. Made with ❤️ for burger lovers.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
